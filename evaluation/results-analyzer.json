@@ -1,0 +1,39 @@
+{
+ "analyzer_passed": 4,
+ "cases": 4,
+ "model": "NOT_RUN",
+ "rows": [
+  {
+   "case": "gemma3-sm75-shared-memory",
+   "analyzer": "PASS",
+   "problems": [],
+   "model": {
+    "status": "NOT_RUN"
+   }
+  },
+  {
+   "case": "gemma3-float16-refused",
+   "analyzer": "PASS",
+   "problems": [],
+   "model": {
+    "status": "NOT_RUN"
+   }
+  },
+  {
+   "case": "combined-tp2-pp2-gate",
+   "analyzer": "PASS",
+   "problems": [],
+   "model": {
+    "status": "NOT_RUN"
+   }
+  },
+  {
+   "case": "qwen-end-to-end-pass",
+   "analyzer": "PASS",
+   "problems": [],
+   "model": {
+    "status": "NOT_RUN"
+   }
+  }
+ ]
+}

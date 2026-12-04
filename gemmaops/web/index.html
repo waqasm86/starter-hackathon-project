@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Enigma GemmaOps</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <h1>Enigma GemmaOps</h1>
+  <p>Why did my GPU inference run fail? Facts are computed from your evidence; Gemma explains them and must cite them.</p>
+</header>
+<main>
+  <section aria-labelledby="h-input">
+    <h2 id="h-input">1. Evidence</h2>
+    <label for="files">Logs, JSON, JSONL or a small ZIP (processed on this machine)</label>
+    <input id="files" type="file" multiple accept=".log,.txt,.json,.jsonl,.zip">
+    <div class="row">
+      <button id="analyze">Analyze files</button>
+      <label for="example">or an example from real runs</label>
+      <select id="example"></select>
+      <button id="run-example">Analyze example</button>
+    </div>
+    <label class="check"><input id="use-model" type="checkbox" disabled> Ask Gemma <span id="backend">(no model backend started)</span></label>
+    <p id="status" role="status" aria-live="polite"></p>
+  </section>
+  <section id="results" hidden aria-labelledby="h-find">
+    <h2 id="h-find">2. Computed findings</h2>
+    <ul id="notes"></ul>
+    <div id="findings"></div>
+    <div id="comparison"></div>
+    <h2>3. Gemma explanation</h2>
+    <div id="diagnosis"></div>
+    <details>
+      <summary>No model here? Run the prompt on your own Gemma and paste the reply</summary>
+      <button id="copy">Copy prompt</button>
+      <label for="reply">Reply (JSON). It is checked against the same contract and marked unverified.</label>
+      <textarea id="reply" rows="8"></textarea>
+      <button id="check">Check reply</button>
+    </details>
+    <h2>4. Export</h2>
+    <div class="row"><button id="md">Download Markdown</button> <button id="json">Download JSON</button></div>
+  </section>
+</main>
+<script src="/app.js"></script>
+</body>
+</html>

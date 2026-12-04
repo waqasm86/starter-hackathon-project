@@ -1,0 +1,21 @@
+{
+  "ok": true,
+  "ranks": [
+    {
+      "rank": 0,
+      "device": 0,
+      "value": 3.0,
+      "backend": "nccl",
+      "world_size": 2
+    },
+    {
+      "rank": 1,
+      "device": 1,
+      "value": 3.0,
+      "backend": "nccl",
+      "world_size": 2
+    }
+  ],
+  "all_reduce_match": true,
+  "backend": "nccl"
+}

@@ -1,0 +1,7 @@
+[
+ {"case": "gemma3-sm75-shared-memory", "primary": "kernel_shared_memory", "required": ["engine_init_failed", "nccl_preflight"], "forbidden": ["gpu_memory"],
+  "facts": {"required": 81920, "limit": 65536}},
+ {"case": "gemma3-float16-refused", "primary": "dtype_refused", "required": [], "forbidden": ["kernel_shared_memory", "gpu_memory"], "facts": {"dtype": "float16"}},
+ {"case": "combined-tp2-pp2-gate", "primary": "parallelism_unsupported", "required": ["insufficient_gpus", "recorded_verdicts"], "forbidden": ["kernel_shared_memory"], "facts": {}},
+ {"case": "qwen-end-to-end-pass", "primary": null, "required": ["jobs", "recorded_verdicts"], "forbidden": ["engine_init_failed", "gpu_memory"], "facts": {}}
+]
