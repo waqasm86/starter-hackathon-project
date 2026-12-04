@@ -1,0 +1,24 @@
+{
+ "tp": 1,
+ "pp": 2,
+ "world_size": 2,
+ "gpus": [
+  0,
+  1
+ ],
+ "gate": [
+  "RUNNABLE",
+  "TP=1 x PP=2 on GPU(s) 0,1"
+ ],
+ "offline": {
+  "ok": false,
+  "error_type": "EngineError",
+  "error": "vLLM engine initialisation failed: RuntimeError: Engine core initialization failed. See root cause above. Failed core proc(s): {'EngineCore': 1}",
+  "nccl": {
+   "transports": {
+    "SHM/direct": 4
+   },
+   "init_complete": 1
+  }
+ }
+}

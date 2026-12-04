@@ -1,0 +1,49 @@
+{
+ "jobs": [
+  {
+   "claimed": true,
+   "inference_started": true,
+   "events_committed": true,
+   "completion_committed": true,
+   "outcome": "succeeded",
+   "verified": true,
+   "generation_delta": 167.0
+  },
+  {
+   "claimed": true,
+   "inference_started": true,
+   "events_committed": true,
+   "completion_committed": true,
+   "outcome": "succeeded",
+   "verified": true,
+   "generation_delta": 22.0
+  },
+  {
+   "claimed": true,
+   "inference_started": true,
+   "events_committed": true,
+   "completion_committed": true,
+   "outcome": "succeeded",
+   "verified": true,
+   "generation_delta": 23.0
+  },
+  {
+   "claimed": true,
+   "inference_started": true,
+   "events_committed": true,
+   "completion_committed": true,
+   "outcome": "succeeded",
+   "verified": true,
+   "generation_delta": 256.0
+  },
+  {
+   "claimed": true,
+   "inference_started": true,
+   "events_committed": true,
+   "completion_committed": true,
+   "outcome": "succeeded",
+   "verified": true,
+   "generation_delta": 256.0
+  }
+ ]
+}

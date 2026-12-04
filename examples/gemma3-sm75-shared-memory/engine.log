@@ -1,0 +1,4 @@
+(EngineCore pid=414) ERROR 12-03 16:05:50 [core.py:1231] triton.runtime.errors.OutOfResources: out of resource: shared memory, Required: 81920, Hardware limit: 65536. Reducing block sizes or `num_stages` may help.
+(EngineCore pid=414) triton.runtime.errors.OutOfResources: out of resource: shared memory, Required: 81920, Hardware limit: 65536. Reducing block sizes or `num_stages` may help.
+RuntimeError: Engine core initialization failed. See root cause above. Failed core proc(s): {}
+stokastisk.errors.EngineError: vLLM engine initialisation failed: RuntimeError: Engine core initialization failed. See root cause above. Failed core proc(s): {}

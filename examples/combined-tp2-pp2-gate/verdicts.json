@@ -1,0 +1,8 @@
+{
+ "results": {
+  "TP2_PP2": {
+   "status": "BLOCKED_INSUFFICIENT_GPUS",
+   "reason": "TP=2 x PP=2 needs 4 GPUs, 2 present; independently, the Stokastisk SDK accepts TP x PP <= 2, so it would also be refused with 4 GPUs. SDK: UnsupportedParallelismError: TP=2 x PP=2 needs 4 GPUs; the target has 2"
+  }
+ }
+}
